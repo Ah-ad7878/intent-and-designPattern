@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="64dp"
+        android:layout_marginTop="56dp"
+        android:text="Dialog Design pattern and intent"
+        android:textColor="@color/text"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toTopOf="@id/guideline_hori" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/click_btn"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="132dp"
+        android:background="@color/black"
+        android:text="Click"
+        android:textColor="@color/text_colour"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toTopOf="@id/guideline_hori" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/time_picker"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/black"
+        android:text="SetTime"
+        android:textColor="@color/text_colour"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toBottomOf="@id/click_btn" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/date_picker"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/black"
+        android:text="DatePicker"
+        android:textColor="@color/text_colour"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toBottomOf="@id/time_picker" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/dialUp_btn"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/black"
+        android:text="Dialup"
+        android:textColor="@color/text_colour"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toBottomOf="@id/date_picker" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/nextActivity"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/black"
+        android:text="MapActivity"
+        android:textColor="@color/text_colour"
+        app:layout_constraintStart_toStartOf="@id/guideline_vert"
+        app:layout_constraintTop_toBottomOf="@id/dialUp_btn" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/clickForCamera"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/black"
+        android:text="camera"
+        android:textColor="@color/text_colour"
+        app:layout_constraintStart_toStartOf="@+id/nextActivity"
+        app:layout_constraintTop_toBottomOf="@id/nextActivity" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_hori"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.07"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_vert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.03"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
